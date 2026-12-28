@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["SC4MJK8235.com.trunghai.timefly", "SC4MJK8235.com.trunghai.linktest"],
+        "components": [{ "/": "/timefly-site/add/*" }]
+      }
+    ]
+  }
+}
